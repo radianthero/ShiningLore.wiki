@@ -1,1 +1,1 @@
-a
+You'll have to have downloaded the Shining Lore files, you can get them ([Here on Mega.nz](https://mega.nz/file/BSN1xDzY#v0p2QhRpJoZdIKVmaJWjIjD51IYQmtaWd5WPGqk90mI)) or from the ([Internet Archive](https://archive.org/details/ShiningLore))
