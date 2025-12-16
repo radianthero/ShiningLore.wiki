@@ -6,4 +6,4 @@ One thing I noticed pretty quick is that the applications don't work too well on
 
 I recommend setting up an XP VM, it probably works on W7 better, but I haven't tested it myself, just on XP 32 bit, and things just work better for it.
 
-Install server guide:
+Install server guide: ([Here](https://github.com/radianthero/ShiningLore/wiki/Installing-the-server))
