@@ -5,9 +5,7 @@ You'll have to have downloaded the Shining Lore files, you can get them ([Here o
 
 In here, you'll see three folders. For now, you'll just want the ShiningLoreServerSetup.
 
-# Important
-
-You'll need to make a D drive manually; the program is expecting this to exist, and will give an error if you don't. I find it's easiest if you make a second drive, around 5 Gigs, and format it in Windows XP, then put it as the D drive.
+# Important You'll need to make a D drive manually; the program is expecting this to exist, and will give an error if you don't. I find it's easiest if you make a second drive, around 5 Gigs, and format it in Windows XP, then put it as the D drive.
 
 Once extracted, you'll get a folder of Chinese characters. You'll then want to start the SlServerSetup. Once done, install the .reg as well. You can add it manually if you so wish. 
 
@@ -15,9 +13,7 @@ Once completed, you'll see a Load icon on the Desktop. Go to the D drive, and do
 
 Next, go to local\apache, and send the Apache to the deskop. You'll have to run it for the server to open.
 
-# Important
-
-The next steps will require both your Y and Z drive to be available. You don't have to make separate drives, but no other drives can have this. VMware/VirtualBox will set the shared folders to the Z drive by default.
+# Important The next steps will require both your Y and Z drive to be available. You don't have to make separate drives, but no other drives can have this. VMware/VirtualBox will set the shared folders to the Z drive by default.
 
 Once load is opened, click Unlock. Once you're in the Load tab. Press the Y/Z buttons; this should launch you to the D tab. If it doesn't, go there, and go to the star folder. Select a .txt file (any is fine), repeat this for both Y and Z. If you didn't clear the Y/Z folders, the next steps won't work!
 
