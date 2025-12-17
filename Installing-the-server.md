@@ -46,3 +46,8 @@ Now, back to the Load tab, you'll see two buttons that are ZoneServer; select th
 If you go to the gateway server again and select ServerList, these should now be set as true from false. The MessageServer will also go from waiting to connect.
 
 That means that your server is now loaded and ready to be connected to by the client.
+
+<img width="512" height="538" alt="image" src="https://github.com/user-attachments/assets/97151da3-d48c-47e5-8372-47ef5c53cf88" />
+
+<img width="527" height="198" alt="image" src="https://github.com/user-attachments/assets/f881f8d2-1eb3-4d30-84ea-286b9170cd61" />
+
