@@ -52,7 +52,7 @@ This means that we have everything that we need to log in
 Next
 
 INSERT INTO useraccount (Account, Password)
-VALUES ('testuser', 'testpass'); (you can put whatever you want for the username/password.
+VALUES ('testuser', 'testpass'); (you can put whatever you want for the username/password.)
 
 You should then see 
 
