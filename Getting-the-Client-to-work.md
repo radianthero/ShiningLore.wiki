@@ -22,16 +22,17 @@ If you don't see the database, then you didn't add the .reg to the PC/added it m
 
 Once you're in mySQL
 
-USE sldb;
-SHOW TABLES;
+`USE sldb;`
+
+`SHOW TABLES;`
 
 You should then see 
 
-+----------------+
+`+----------------+
 | Tables_in_sldb |
 +----------------+
 | useraccount    |
-+----------------+
++----------------+`
 
 and 
 
