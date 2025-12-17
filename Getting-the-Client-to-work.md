@@ -15,7 +15,9 @@ The files do come with php to register users, but I found that it was easier to 
 If you don't see the database, then you didn't add the .reg to the PC/added it manually. with the following command
 
 `CREATE USER 'celes'@'localhost' IDENTIFIED BY '12345';`
+
 `GRANT ALL PRIVILEGES ON sldb.* TO 'celes'@'localhost';`
+
 `FLUSH PRIVILEGES;`
 
 Once you're in mySQL
