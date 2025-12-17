@@ -36,32 +36,20 @@ You should then see
 
 and 
 
-DESCRIBE useraccount;
-+-----------------+-------------+------+-----+------------+-------+
-| Field           | Type        | Null | Key | Default    | Extra |
-+-----------------+-------------+------+-----+------------+-------+
-| Account         | varchar(20) |      | PRI |            |       |
-| Password        | varchar(20) |      |     |            |       |
-| Char1           | varchar(24) | YES  |     |            |       |
-| Char2           | varchar(24) | YES  |     |            |       |
-| Char3           | varchar(24) | YES  |     |            |       |
-| Char4           | varchar(24) | YES  |     |            |       |
-| Char5           | varchar(24) | YES  |     |            |       |
-| Permission      | int(4)      |      |     | 0          |       |
-| LastConnectDate | varchar(24) | YES  |     | 2004-01-01 |       |
-| LastConnectTime | varchar(24) | YES  |     | 11:11:11   |       |
-+-----------------+-------------+------+-----+------------+-------+
+`DESCRIBE useraccount;`
+
+It should show off the whole database. 
 
 This means that we have everything that we need to log in
 
 Next
 
-INSERT INTO useraccount (Account, Password)
-VALUES ('testuser', 'testpass'); (you can put whatever you want for the username/password.)
+`INSERT INTO useraccount (Account, Password)`
+
+`VALUES ('user', 'pass'); (you can put whatever you want for the username/password.)`
 
 You should then see 
 
 Query OK, 1 row affected (0.00 sec)
 
-And thats it, you've now made an account, and can log in to the game.
-
+And that's it, you've now made an account, and can log in to the game.
