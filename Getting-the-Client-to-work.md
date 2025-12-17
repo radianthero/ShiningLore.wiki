@@ -6,15 +6,17 @@ Right-click on the exe for SlOnline, and send it to the desktop. After that, rig
 
 The files do come with php to register users, but I found that it was easier to add it manually. Follow these commands.
 
-cd /d D:\usr\local\mysql\bin (you could add this to PATH instead, up to you)
+`cd /d D:\usr\local\mysql\bin` (you could add this to PATH instead, up to you)
 
-mysql -u celes -p password is 12345
+`mysql -u celes -p`
+
+`password is 12345`
 
 If you don't see the database, then you didn't add the .reg to the PC/added it manually. with the following command
 
-CREATE USER 'celes'@'localhost' IDENTIFIED BY '12345';
-GRANT ALL PRIVILEGES ON sldb.* TO 'celes'@'localhost';
-FLUSH PRIVILEGES;
+`CREATE USER 'celes'@'localhost' IDENTIFIED BY '12345';`
+`GRANT ALL PRIVILEGES ON sldb.* TO 'celes'@'localhost';`
+`FLUSH PRIVILEGES;`
 
 Once you're in mySQL
 
