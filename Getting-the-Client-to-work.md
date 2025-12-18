@@ -12,7 +12,7 @@ Assuming that you have the server loaded up, and the zone server is connected, t
 
 If it doesn't, then you didn't add the command to the target.
 
-#How to log on.
+# How to log on.
 
 The files do come with php to register users, but I found that it was easier to add it manually. Follow these commands.
 
