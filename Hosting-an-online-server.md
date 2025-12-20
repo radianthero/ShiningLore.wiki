@@ -1,4 +1,4 @@
-#This is hypothetical, I haven't done it yet.
+# This is hypothetical, I haven't done it yet, but the instructions should be correct from my testing of hosting a lan server
 
 You don't need Windows XP to host the servers; Windows 10 works just fine.
 
