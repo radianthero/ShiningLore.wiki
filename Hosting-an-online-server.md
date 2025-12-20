@@ -24,7 +24,7 @@ Log in to mysql (found in D:), and do
 
 `USE sldb;`
 
-`SELECT * FROM useraccount WHERE Account='';(in the quotations, put the username you entered)
+`SELECT * FROM useraccount WHERE Account='';` (in the quotations, put the username you entered)
 
 You should then see something like this
 
