@@ -70,6 +70,12 @@ http://localhost/reg/adminreg.php?username=gm1&pass=123456&ad=30 works, and it s
 
 <img width="685" height="202" alt="image" src="https://github.com/user-attachments/assets/7b718d07-3c33-41cd-b556-cfc6fffd9763" />
 
+And after checking the database, we can see
+
+<img width="637" height="173" alt="image" src="https://github.com/user-attachments/assets/4f7f2033-c35f-4f0e-8a4a-1ba1ab342c74" />
+
+It was created, and we recorded our Permission level.
+
 Of course, you can just use the normal website in `D:\usr\www\html\reg\adminreg.htm`
 
 Because of the importance of this website, you may want to password-protect it/change the url - along with the database/password when hosting your own server.
