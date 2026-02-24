@@ -1,6 +1,6 @@
 An English/other language translation should be pretty doable. Since it's a PC game, it already includes an English font and will accept English text for login/typing to people in the game.
 
-The game's strings are stored in Slserver\Misc\ZoneStringTable.
+The game's strings are stored in Slserver\Misc\ZoneStringTable. Items/equips unknown.
 
 While usually it's a bad thing when strings are stored server-side, because we have access to the files themselves, it's not so bad.
 
@@ -12,6 +12,20 @@ For an example.
 
 我叫根特，多伦派三个弓箭手来调查盗贼隧道的情况，我是其中一员。 is 62 characaters long. Each character takes up 2 bytes, so while the text shown is only 31 characters, it's considered 62 characters long in the file. 
 
+I will include the English Translations, but these are Machine translations, so not the best, will be playable.
+
+File list - this will be updated as work is done, describing what the files in ZoneStringTable are for.
+
+111 - Talking about what the Travel Center does.
+
+121 - Talking about what the Travel Center does.
+
+124 - Paying to go through a tunnel.
+
+129 - Talking about what the Travel Center does.
+
+142 - Entering the Ancient Ruins of the Lunar people
+ 
 The good news is that English characters are only 1 byte long, so we have 62 characters to use to translate the original text.
 
 This does include adding a bunch of spaces to pad out the total character length, if we translated the text, but need to fill out the rest of the characters.
