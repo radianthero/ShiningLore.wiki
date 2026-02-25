@@ -24,6 +24,8 @@ File list - this will be updated as work is done, describing what the files in Z
 
 129 - Talking about what the Travel Center does.
 
+133 - Talking about Thieves, Green and Red Towers.
+
 142 - Entering the Ancient Ruins of the Lunar people
  
 The good news is that English characters are only 1 byte long, so we have 62 characters to use to translate the original text.
