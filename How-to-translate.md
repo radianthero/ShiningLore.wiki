@@ -26,6 +26,8 @@ File list - this will be updated as work is done, describing what the files in Z
 
 133 - Talking about Thieves, Green and Red Towers.
 
+140 - Doing a test to get a Saphire
+
 142 - Entering the Ancient Ruins of the Lunar people
  
 The good news is that English characters are only 1 byte long, so we have 62 characters to use to translate the original text.
