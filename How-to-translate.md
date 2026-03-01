@@ -32,11 +32,15 @@ File list - this will be updated as work is done, describing what the files in Z
 
 142 - Entering the Ancient Ruins of the Lunar people
 
-402 - A ghosts asks for an item to help them pass on.
+402 - A ghost asks for an item to help them pass on.
 
 Shop - Unknown, it has a lot of names so perhaps the shop owner names? Mostly empty.
 
-TZone1 - Unkown, lots of names, maybe test room? It makes reference to wines that give buffs to things like stats, skills, etc.
+TZone1 - Unknown, lots of names, maybe test room? It makes reference to wines that give buffs to things like stats, skills, etc.
+
+Quest - Unknown, mostly junk data.
+
+Quest Sample - Provides a lot of text about presumably (making) new quests.
  
 The good news is that English characters are only 1 byte long, so we have 62 characters to use to translate the original text.
 
