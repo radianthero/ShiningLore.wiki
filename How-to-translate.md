@@ -12,7 +12,7 @@ For an example.
 
 我叫根特，多伦派三个弓箭手来调查盗贼隧道的情况，我是其中一员。 is 62 characaters long. Each character takes up 2 bytes, so while the text shown is only 31 characters, it's considered 62 characters long in the file. 
 
-I will include the English Translations, but these are Machine translations, so not the best, will be playable.
+I will include the English Translations, but these are Machine translations, and not proofread, just enough to play the game.
 
 File list - this will be updated as work is done, describing what the files in ZoneStringTable are for.
 
@@ -31,6 +31,12 @@ File list - this will be updated as work is done, describing what the files in Z
 140 - Doing a test to get a Saphire
 
 142 - Entering the Ancient Ruins of the Lunar people
+
+402 - A ghosts asks for an item to help them pass on.
+
+Shop - Unknown, it has a lot of names so perhaps the shop owner names? Mostly empty.
+
+TZone1 - Unkown, lots of names, maybe test room? It makes reference to wines that give buffs to things like stats, skills, etc.
  
 The good news is that English characters are only 1 byte long, so we have 62 characters to use to translate the original text.
 
