@@ -1,8 +1,6 @@
 An English/other language translation should be pretty doable. Since it's a PC game, it already includes an English font and will accept English text for login/typing to people in the game.
 
-The game's strings are stored in Slserver\Misc\ZoneStringTable. Items/equips unknown.
-
-While usually it's a bad thing when strings are stored server-side, because we have access to the files themselves, it's not so bad.
+The game's quest are stored in Slserver\Misc\ZoneStringTable, everything else is in Slserver\Misc\, like equips, ability names, items, etc. 
 
 The game was created by a Korean company, but all the strings have since been changed to be Chinese. To edit them, you'll need a hex editor. I use 010, but HxD is another good option. You'll need to set the language to Chinese Simplified in order for the strings to be shown properly, or else they will be garbled.
 
