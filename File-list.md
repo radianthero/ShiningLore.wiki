@@ -176,6 +176,6 @@ conversion - Might be what convers junk data into something usable, its the four
 
 item_set - Mostly blank, but its the third biggest file, and all the text is evenly spaced out, so probably useful.
 
-StringTableKorean - This seems to be a text container for a lot of text in the game, which is confusing, since ZoneStrings folder also contains a lot of strings.
+StringTableKorean - This seems to be a text container for the UI elements.
 
 itemTable - The biggest file, but has no actual strings, lots of IDs for items, and junk data.
