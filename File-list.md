@@ -4,11 +4,27 @@ This will explain the file tree for text containers, and a brief description on 
 
 This is where the text the game uses for quests and dialogue.
 
+101 - 
+
+104 - 
+
+105 -
+
+111 - 
+
+112 -
+
 111 - Talking about what the Travel Center does.
+
+112 -
+
+113 - 
 
 121 - Talking about what the Travel Center does.
 
-124 - Paying to go through a tunnel.
+124 - Paying to go through a tunnel. 
+
+125 -
 
 128 - Seems to be the same as 133
 
@@ -20,7 +36,25 @@ This is where the text the game uses for quests and dialogue.
 
 142 - Entering the Ancient Ruins of the Lunar people
 
+201 -
+
+202 - 
+
+204 -
+
+205 -
+
+313 - 
+
+315 -
+
 402 - A ghost asks for an item to help them pass on.
+
+403 -
+
+NPC -
+
+NewEventTest -  
 
 Shop - Unknown, it has a lot of names so perhaps the shop owner names? Mostly empty.
 
@@ -29,6 +63,10 @@ TZone1 - Unknown, lots of names, maybe test room? It makes reference to wines th
 Quest - Unknown, mostly junk data.
 
 Quest Sample - Provides a lot of text about presumably (making) new quests.
+
+QuestTest01 -
+
+QuestTest04 - 
 
 ## Slserver/Misc
 
