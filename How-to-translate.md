@@ -12,33 +12,6 @@ For an example.
 
 I will include the English Translations, but these are Machine translations, and not proofread, just enough to play the game.
 
-File list - this will be updated as work is done, describing what the files in ZoneStringTable are for.
-
-111 - Talking about what the Travel Center does.
-
-121 - Talking about what the Travel Center does.
-
-124 - Paying to go through a tunnel.
-
-128 - Seems to be the same as 133
-
-129 - Talking about what the Travel Center does.
-
-133 - Talking about Thieves, Green and Red Towers.
-
-140 - Doing a test to get a Saphire
-
-142 - Entering the Ancient Ruins of the Lunar people
-
-402 - A ghost asks for an item to help them pass on.
-
-Shop - Unknown, it has a lot of names so perhaps the shop owner names? Mostly empty.
-
-TZone1 - Unknown, lots of names, maybe test room? It makes reference to wines that give buffs to things like stats, skills, etc.
-
-Quest - Unknown, mostly junk data.
-
-Quest Sample - Provides a lot of text about presumably (making) new quests.
  
 The good news is that English characters are only 1 byte long, so we have 62 characters to use to translate the original text.
 
