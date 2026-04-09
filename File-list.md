@@ -1,6 +1,6 @@
 This will explain the file tree for text containers, and a brief description on what they do.
 
-##Slserver/Misc/ZoneStringTables - This is where the text the game uses for quests and dialogue.
+## Slserver/Misc/ZoneStringTables - This is where the text the game uses for quests and dialogue.
 
 111 - Talking about what the Travel Center does.
 
