@@ -1,6 +1,8 @@
-This will explain the file tree for text containers, and a brief description on what they do.
+This will explain the file tree for text containers, and a brief description on what they do. All files are in .sox, unless otherwise stated.
 
-## Slserver/Misc/ZoneStringTables - This is where the text the game uses for quests and dialogue.
+## Slserver/Misc/ZoneStringTables
+
+This is where the text the game uses for quests and dialogue.
 
 111 - Talking about what the Travel Center does.
 
@@ -136,4 +138,6 @@ conversion - Might be what convers junk data into something usable, its the four
 
 item_set - Mostly blank, but its the third biggest file, and all the text is evenly spaced out, so probably useful.
 
-StringTableKorean - 
+StringTableKorean - This seems to be a text container for a lot of text in the game, which is confusing, since ZoneStrings folder also contains a lot of strings.
+
+itemTable - The biggest file, but has no actual strings, lots of IDs for items, and junk data.
