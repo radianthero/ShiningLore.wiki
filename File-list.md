@@ -28,7 +28,7 @@ Quest - Unknown, mostly junk data.
 
 Quest Sample - Provides a lot of text about presumably (making) new quests.
 
-##Slserver/Misc
+## Slserver/Misc
 
 This is where text is for non NPCs, things like item names/description, ability names, etc. Mostly blank means it has a few strings that might be names, or just junk data
 
