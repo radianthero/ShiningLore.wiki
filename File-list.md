@@ -172,10 +172,10 @@ ability_part2 - Mostly blank
 
 ability_client - Text for all the abilities
 
-conversion - Might be what convers junk data into something usable, its the fourth biggest file.
+conversion - Might be what converts junk data into something usable, its the fourth biggest file.
 
 item_set - Mostly blank, but its the third biggest file, and all the text is evenly spaced out, so probably useful.
 
-StringTableKorean - This seems to be a text container for the UI elements.
+StringTableKorean - This seems to be a text container for the UI elements. There's actually some English strings already in the files, despite it being a Chinese translation
 
 itemTable - The biggest file, but has no actual strings, lots of IDs for items, and junk data.
