@@ -70,112 +70,126 @@ QuestTest04 -
 
 ## Slserver/Misc
 
-This is where text is for non NPCs, things like item names/description, ability names, etc. Mostly blank means it has a few strings that might be names, or just junk data
+This is where text is for non NPCs, things like item names/description, ability names, etc. Mostly blank means it has a few strings that might be names, or just junk data. This is pulled from the Angel e-book, with translation done with deepl. 
 
-interior_room - Blank file
+ability_client - The setting of skill attributes, the attack, scope, action, etc. of the skills
 
-interior_furniture - Blank file
+ability_part2 - Expanding the skill
 
-MONSTER_MOVE_TYPE - Mostly blank file
+Cafefood - Table food name, appearance, quantity, price, etc.
 
-server_list - Shows the IPs for the Servers Seraphim and Athena - but when testing, the client doesn't connect to these servers. 
+Conversion - The impact of various attribute points on the growth of skill attacks and character life, defense, dodging, etc.
 
-minigame_typing_balance - Blank file
+EventDefFuncClient - Unknown
 
-EventDefFuncServer - Blank file
+EventDefFuncServer - Unknown
 
-EventDefFuncClient - Blank file
+external_jamming_list - Anti cheat, looking for speed
 
-prop_set - Blank file
+GlobalClientEvent - Record the client's events
 
-pet_ability - Mostly blank, some item names listed
+GlobalServerEvent - Record the server actions
 
-MONSTER_ATTACK_TYPE - Mostly blank
+hair_color - Coloring of hairstyle files through RGB color matching
 
-hair_color - Mostly blank
+hair_stylist - Set hairstyles, hair color, gender, and prices for hairdressers in the city
 
-prop - Mostly blank, some item names listed
+Hairstyle - Various hairstyles corresponding to the gender, hair_stylist.sox hairstyle ID needs to exist here
 
-pet_motion - Mostly blank
+interior_furniture - The item ID corresponding to several pieces of furniture
 
-minigame_interface - Mostly blank, names of mini games given
+interior_room - IDs of several rooms
 
-minigame_rank - Gives titles for the mini games ranks
+item_combination -  The probability of success, whether the loss, the number of items needs, etc. 
 
-QuestInfo - Mostly blank
+item_modifier - The setting of the additional attributes of the equipment: such as the material and effect required for the characteristics of the tailor to the clothes
 
-Minigame_slmon - Mostly blank
+item_set - Categorize multiple item numbers, NPC trading and monster drops corresponding to the item group ID.
 
-lv_db - Mostly blank
+itemTable - Properties of items: use level, use effect, whether consumption, items several groups, etc
 
-minigame_ufo - Mostly blank
+levelup_ability - Changes in skill attacks after character escalation
 
-minigame_typing - Has some monster names
+lv_db - Points of strength, agility, life, and so on in which each occupation is upgraded under different attributes
 
-mini_map - Names for places to go to on the map, i.e. Guilds, Healers, item shops, etc.
+LV_EXT_DB - The experience value required for each level to the next level: the less EXT, the faster the upgrade
 
-pet_conversion - Mostly blank
+lvup_db - The growth of points in the case of VG, G, L, and P, that is, the angel's "increase point"
 
-whether_forcast3 - Mostly blank
+Map_Continent - The connection between maps in the continent
 
-whether_forcast2 - Mostly blank
+merchant - The game NPC merchant's trade, the item ID is item_set.sox Items in the classification number
 
-cafefood - Names for food you can buy at a cafe
+minimap - Small map displayed in the top left corner of the game, setting the name of the relevant building and corresponding icon
 
-StringTableKorean_Tip - Unsure, it shows commands to do actions, but the text is mostly names.
+minigame_interface - It stipulates the number of participants in the angel mini-game, the amount of bets, etc
 
-LV_EXT_DB - Mostly blank
+minigame_rank - Grade evaluation, role unknown.
 
-hairstyle - Mostly blank
+minigame_slmon - Set the appearance, attack, life, movement, etc. of each piece
 
-weapon_animation_category - Mostly blank
+minigame_typing - Set the monster ID and movement speed, probability, and length of the phrase in the game.
 
-hair_stylist - Mostly blank
+minigame_typing_balance - Set the typing game monster attacks, effects and duration of items.
 
-lvup_db - Mostly blank
+minigame_typing_word - The game will randomly produce the text and phrases contained in the file
 
-zone - Names for the zones you can go to
+minigame_UFO - The speed of the UFO egg grab and the frequency of cursor click
 
-external_jamming_list - Mostly blank, seems to a filter to detect cheat programs.
+Monster- In-game monster properties (level, damage, drop, defense, range of movement)
 
-Map_Continent - Mostly blank
+MONSTER_ATTACK_TYPE - It is not known that there is only one type of attack damage, and it is estimated that it represents physical damage.
 
-whether_forecast - Mostly blank
+MONSTER_MOVE_TYPE - Monsters move speed and time to pursuit
 
-sound - Mostly blank
+MONSTER_part2 - Every monster's attack
 
-summon - Mostly blank
+pet_ability - Ability the type of pet (development unfinished)
 
-minigame_typing_word - A big list of words/phrases to use for the mini game.
+pet_conversion - Changes in experience, attacks, life recovery, flight, etc. needed for pet growth
 
-Tile_FX - Mostly blank
+pet_motion - Set the duration of pet attacks, free time, pick up items, recovery, etc
 
-merchant - Lots of junk data
+prop - Set the type of player action, minimum arrangement, 3D coordinates
 
-item_modifer - Used for synthing stuff, explaining what you're doing/getting.
+prop_set - The ID of the underground building
 
-monster - A lot of junk data
+QuestInfo - Allows you to accept/track quests.
 
-levelup_ability - Contains lots of names, but some random text as well, but its a large file (relative to others).
+server_list - Server name and its IP address (client valid)
 
-string_subs - Presumable a banned word/phrases file. 18+, lots of vulgar stuff inside, though very few English words.
+sound - Key sound effects
 
-item_combination - Lots of junk data
+string_subs - Language filter (18+, most are in Chinese, but there's a lot of messed up stuff)
 
-GlobalClientEvent.ngs - It has some strings, but its mostly names, and junk data. 
+StringTableKorean - UI, item names, some dialogue. Most strings used in the game is here
 
-MONSTER_part2 - Mostly blank
+StringTableKorean_Tip - Unkown
 
-GlobalServerEvent.ngs - Seems to be a way for the server to host events/notify people. But hard to translate most of this.
+summon - The attributes of the summoned monsters (intelligence, will, strength, defense, duration)
 
-ability_part2 - Mostly blank
+Tile_FX - The geographical setting of the continent of Anterol: cities, deserts, grasslands, mountains, etc.
 
-ability_client - Text for all the abilities
+weapon_animation_category - Various movements of characters when they take weapons (standing, walking, running, attacking)
 
-conversion - Might be what converts junk data into something usable, its the fourth biggest file.
+whether_forecast - Set the light, density, cloud, fog effect, and classify the number
 
-item_set - Mostly blank, but its the third biggest file, and all the text is evenly spaced out, so probably useful.
+Whether_forecast2 - Set the light, density, cloud, fog effect with weather number 1001 
 
-StringTableKorean - This seems to be a text container for the UI elements. There's actually some English strings already in the files, despite it being a Chinese translation
+Whether_forecast3 - Set the weather number 3001 for light, density, clouds, fog effects
 
-itemTable - The biggest file, but has no actual strings, lots of IDs for items, and junk data.
+zone - Map type, background music, weather, character light, field of view, map rules
+
+## Additional Notes
+
+merchant.sox,minigame_UFO.sox,Monster Sox They store items, UFO machine items and monster drop items used separately, and their items IDs are allitem_set.soxThe item group ID, and the item group ID is required.itemTable.soxThere is a corresponding item ID. The rare rate of the item (the probability of production = 100% - the rare rate), the reference order isitemTable.sox->item_set.sox-> Use the item group ID file. Similarly, hair type fileshair_stylist.soxEHairstyle.soxThe hairstyle ID is a reference.
+
+lv_db.sox Related to the professional growth of different attributes in the game: warriors, pharmacists, cooks, tailors, technicians, respectively, under the fire attribute, water attribute, wind attribute, electrical attribute, earth attribute, upgrade the number of points obtained by the strength, agility, life, intelligence, and will, divided into VG, G, L, P four levels. VG = very Good, G = Good, L = Low, P = Poor (rarely).
+
+lvup_db.soxI t is set up with the addition points of the VG, G, L, and P levels, such as the frequency of each level of addition when the character level is higher, and there is no incremental point at the 20, 30, 40, 50, 60, 70, 80, 90, 100-150 levels; the frequency of the P-increase point is the lowest, and 1 attribute point can be attached after multiple levels.
+
+zone.sox Decide the map climate, rules. The weather ID is whether_forecast.sox The weather number in the middle is 1001, 2001, 3001, 4001, 4001; the map rules include: map type, map level, skill use, PK is allowed, giving the client great permissions
+
+The SOX file in this directory is basically a text description, and the files at the beginning of the map number, such as: 101Korean.sox401, Korean.sox, etc., are the dialogue of NPCs in the current map. The nes file is related to the NPC's task, the transactional dialogue setting. Other documents are basically not very meaningful, because they are textual descriptions, and have nothing to do with the settings
+
+Regarding the content and numerical meaning of each SOX file, because the amount of data is large, it is more time-consuming to organize, so it is not particularly explained here. Related SOX editing tools, more commonly and useful is the South Palace Chitose wrote in the framework environment running in the cage. However, because of the rules of the game, it is generally more sensitive to the description of SOX. The role of some SOX files is still relatively vague, I only guess from the literal, specific more content needs each person to explore their own, personal ability to limit.
