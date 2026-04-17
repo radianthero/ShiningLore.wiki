@@ -1,72 +1,29 @@
-The config file SlConfig.exe breaks once it's opened; this seems to be set to the resolution.
+The config file SlConfig.exe breaks once it's opened; this may be due to Win 98 reg problems
 
-The reg is at Computer\HKEY_CURRENT_USER\SOFTWARE\Phantagram\Shining Lore Online
+The reg is at Computer\HKEY_CURRENT_USER\SOFTWARE\Phantagram\Shining Lore Online, but the resolution doesn't seem to change when changed through the reg.
 
-and shows `Resolution bc 6f b3 a8` but this is wrong/bugged, and needs to be changed to one of the following (these are resolutions the config already uses)
+In the file for the server install, you'll get `天使电子书网页格式(电子书源文件)`. This is the handbook for techincal details. Go into the `tool` folder, this will have a lot of files to be used to edit things. 
 
-`Resolution  | REG_BINARY bytes (little-endian)`
+You will have to extract `SlConfigtool.rar`, not `SlCOnfig`, these are two different programs. the non tool one is what the client comes with, and is broken. The tool one seems to be modified to offer more features.
 
-`1920x1080 80 08 38 04`
+Though the text will be messed up/Chinese, its pretty easy.
 
-`640x480 80 02 E0 01`
+For max settings, choose the top options, as shown
 
-`720x480 D0 02 E0 01`
+<img width="181" height="180" alt="image" src="https://github.com/user-attachments/assets/6d4c43e8-7aea-4dbc-a8d9-6f3617c2a2ba" />
 
-`720x576 D0 02 40 02`
+<img width="174" height="148" alt="image" src="https://github.com/user-attachments/assets/3358af12-88e0-4a8e-b681-23b872e669fe" />
 
-`800x600 20 03 58 02`
+<img width="185" height="180" alt="image" src="https://github.com/user-attachments/assets/dd0faa5b-af6a-42cd-90d2-c0542461dca7" />
 
-`1024x768 00 04 00 03`
+On the bottom right, there's a check box that translates to fix full screen, unsure what it does, when selecting it, it pops up with `对于某些机子必须把“屏幕刷新频率"修改成00Hz,解决3D启动错误问题的选项。如无问题,请勿选择! `, roughly translating to `For certain devices, you must set the “Screen Refresh Rate” to 00Hz to resolve 3D startup errors. If you are not experiencing any issues, do not select this option! ` So may be safe to not turn on.
 
-`1152x864 00 06 60 03`
+Pressing the button above is backs up the registry, saying `原注册表文件已经备份,文件名:SLBack2k.reg 备份地址:C:\,即C盘根目录下 如果需要还原备份文件,请到C盘根目录下双击SLBack2k.reg文件即可 ` or roughly `The original registry file has been backed up. File name: SLBack2k.reg. Backup location: C:\ (the root directory of Drive C). To restore the backup, navigate to the root directory of Drive C and double-click the SLBack2k.reg file. `
 
-`1176x664 A8 04 96 02`
+The buttons are the left are
 
-`1280x720 00 05 D0 02`
+1 Low end fast setup
 
-`1280x800 00 05 20 03`
+2 High end fast setup
 
-`1336x768 38 05 00 03`
-
-`1440x1080 40 06 38 04`
-
-`1600x900 40 06 80 03`
-
-`1600x1024 40 06 00 04`
-
-`1680x1050 90 06 18 04`
-
-`1440x900 40 06 88 03`
-
-If you're curious as how these numbers are made:
-
-The game expects 4 bytes (DWORD) with this packing:
-
-DWORD = Width + (Height << 16)
-
-Width = lower 16 bits
-
-Height = upper 16 bits
-
-Little-endian storage in registry → low byte first
-
-Example:
-
-800x600 Width = 800 = 0x0320, Height = 600 = 0x0258
-
-Packed = 0x02580320
-
-Little-endian bytes = 20 03 58 02
-
-
-For refresh rates
-
-`50 Hz 32 00 00 00`
-`59 Hz 3B 00 00 00`
-`60 Hz 3C 00 00 00`
-`100 Hz 64 00 00 00`
-`119 Hz 77 00 00 00`
-`120 Hz 78 00 00 00`
-`144 Hz 90 00 00 00`
-
-It's important that you don't re-open the config file once you edit the reg, as this will send garbage data to the reg.
+3 Custom setup.
