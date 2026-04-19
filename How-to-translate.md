@@ -25,3 +25,6 @@ This is 97 characters total, and our goal is 62, so we need to find ways to reph
 `Hey, I'm Gent. I'm an archer investigating the bandit tunnels.`
 
 This example would keep the overall message as it was, and reach our byte goal of 62 characters. Of course, we're missing some extra context about Dolo, and the other archers. This could be added in a previous or the next dialogue text. You may have to rephrase the whole dialogue if you want to keep it all together.
+
+
+In the tools folder of the server install folder, there's a SOX viewer. You can't edit the files directly, but is still useful. If there's an issue with formatting, this will tell you. If you try to load a server zone, and a SOX is wrong, it will give an error the SlServer.
