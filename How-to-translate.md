@@ -36,3 +36,5 @@ Editing the .sox file is not enough, it won't be read at all. In the `/tools` fo
 In a CMD, cd to it, then do `Soda.exe /e`. There's a few other paramaters you can input, but this will extract everything, which is all you'll need.
 
 Once done, you'll be left with `_ExeFile_Celes` (celes is the data base name, unsure of its importance), `Event` (holds scripting stuff), `Graphic` (contains all the models for the game, which can be viewed with the PNXviewer in tools), `Misc` (Holds all .sox files. This will be the ones the game reads off of), `Sound` (Contains all music/sound effects the game uses), `Zone`, (contains all the data for maps)
+
+Once you finish editing your files, go back to the cmd, and in the dir for /data/ type `Soda.exe /acd \Misc` this will recompile what you changed.
