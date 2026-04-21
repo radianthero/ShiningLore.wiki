@@ -11,7 +11,9 @@ Once extracted, you'll get a folder of Chinese characters. You'll then want to s
 
 Once completed, you'll see a Load icon on the Desktop. Go to the D drive, and double-click on install.bat.
 
-# The next steps will require both your Y and Z drives to be available. You don't have to make separate drives, like with the D: for older OS, but no other drives can have this. VMware/VirtualBox will set the shared folders to the Z drive by default, so make sure to change the mounting point to something else. 
+# The next steps will require both your Y and Z drives to be available. 
+
+You don't have to make separate drives, like with the D: for older OS, but no other drives can have this. VMware/VirtualBox will set the shared folders to the Z drive by default, so make sure to change the mounting point to something else. 
 
 Once load is opened, click Unlock.
 
