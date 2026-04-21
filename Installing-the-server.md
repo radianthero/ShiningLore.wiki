@@ -9,7 +9,9 @@ If you're on an older OS, then you need to manually make a D: drive, Windows 10 
 
 Once extracted, you'll get a folder of Chinese characters. You'll then want to start the SlServerSetup. Once done, install the .reg as well. You can add it manually if you so wish. 
 
-Once completed, you'll see a Load icon on the Desktop. Go to the D drive, and double-click on install.bat.
+Once completed, you'll see a Load icon on the Desktop. 
+
+# If you get an OBSC error, try running `mysqld-nt.exe --console --basedir="D:\usr\local\mysql" --datadir="D:\usr\local\mysql\data"` while in the `local\mysql` dir. 
 
 # The next steps will require both your Y and Z drives to be available. 
 
