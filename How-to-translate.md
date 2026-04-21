@@ -28,3 +28,11 @@ This example would keep the overall message as it was, and reach our byte goal o
 
 
 In the tools folder of the server install folder, there's a SOX viewer. You can't edit the files directly, but is still useful. If there's an issue with formatting, this will tell you. If you try to load a server zone, and a SOX is wrong, it will give an error the SlServer.
+
+# Adding it to the game
+
+Editing the .sox file is not enough, it won't be read at all. In the `/tools` folder, there's a file called `soda.rar`, extract that, and put it in the client folder `./Shining Lore/data/.
+
+In a CMD, cd to it, then do `Soda.exe /e`. There's a few other paramaters you can input, but this will extract everything, which is all you'll need.
+
+Once done, you'll be left with `_ExeFile_Celes` (celes is the data base name, unsure of its importance), `Event` (holds scripting stuff), `Graphic` (contains all the models for the game, which can be viewed with the PNXviewer in tools), `Misc` (Holds all .sox files. This will be the ones the game reads off of), `Sound` (Contains all music/sound effects the game uses), `Zone`, (contains all the data for maps)
