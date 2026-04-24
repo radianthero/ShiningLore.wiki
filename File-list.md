@@ -1,4 +1,4 @@
-This will explain the file tree for text containers, and a brief description on what they do. All files are in .sox, unless otherwise stated.
+While these files are in /Misc/ in the D: drive, these are NOT the files that are read by the client/server. But this is still helpful for documenting what can be changed.
 
 ## Slserver/Misc/ZoneStringTables
 
