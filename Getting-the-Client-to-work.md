@@ -1,4 +1,6 @@
-# You must use the new client found in NewSlOnline.rar, move that SlOnline.exe file into the LastClient folder from ShiningLoreLastClient2003.10.31.rar. Delete/back up the old one if you wish, but this file will always try to connect to the official Venus server in Shanghai. The new client will look for other servers.
+# You must use the new client found in NewSlOnline.rar, move that SlOnline.exe file into the LastClient folder from ShiningLoreLastClient2003.10.31.rar. 
+
+Delete/back up the old one if you wish, but this file will always try to connect to the official Venus server in Shanghai. The new client will look for other servers. Anytime I talk about opening the game, I'm talking about the new client
 
 You'll notice that anytime the SlOnline.exe file is opened, it will display the message to open the Launcher. This is to patch the game, but the servers are dead, and thus, this won't do anything.
 
@@ -22,13 +24,7 @@ The files do come with php to register users, but I found that it was easier to 
 
 `The default password is 12345. If you changed it manually, then you put it here.`
 
-If you don't see the database, then you didn't add the .reg to the PC/added it manually. with the following command
-
-`CREATE USER 'celes'@'localhost' IDENTIFIED BY '12345';`
-
-`GRANT ALL PRIVILEGES ON sldb.* TO 'celes'@'localhost';`
-
-`FLUSH PRIVILEGES;`
+If you don't see the database, then you didn't add the .reg to the PC, its in the same folder as the server install.
 
 Once you're in mySQL
 
