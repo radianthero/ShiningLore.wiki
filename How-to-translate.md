@@ -1,6 +1,4 @@
-An English/other language translation should be pretty doable. Since it's a PC game, it already includes an English font and will accept English text for login/typing to people in the game.
-
-The game was created by a Korean company, but all the strings have since been changed to be Chinese. To edit them, you'll need a hex editor. I use 010, but HxD is another good option. You'll need to set the language to Chinese Simplified in order for the strings to be shown properly, or else they will be garbled.
+To edit the .sox files (remember to use soda to extract it), you'll need a hex editor. I use 010, but HxD is another good option. You'll need to set the language to Chinese Simplified in order for the strings to be shown properly, or else they will be garbled.
 
 The important thing about editing strings in this fashion is that the bytes must match up exactly, or else it may crash/show corrupted text. 
 
@@ -26,15 +24,18 @@ This is 97 characters total, and our goal is 62, so we need to find ways to reph
 
 This example would keep the overall message as it was, and reach our byte goal of 62 characters. Of course, we're missing some extra context about Dolo, and the other archers. This could be added in a previous or the next dialogue text. You may have to rephrase the whole dialogue if you want to keep it all together.
 
-
-In the tools folder of the server install folder, there's a SOX viewer. You can't edit the files directly, but is still useful. If there's an issue with formatting, this will tell you. If you try to load a server zone, and a SOX is wrong, it will give an error the SlServer.
+In the tools folder of the server install folder, there's a SOX viewer. You can't edit the files directly with this, but is still useful. If there's an issue with formatting, this will tell you. If you try to load a server zone, and a SOX is wrong, it will give an error with the SlServer.
 
 # Adding it to the game
 
-Editing the .sox file is not enough, it won't be read at all. In the `/tools` folder, there's a file called `soda.rar`, extract that, and put it in the client folder `./Shining Lore/data/.
+Editing the .sox file found in /Misc/ is not enough, it doesn't read the loose files found there, instead it reads from the `.sop` files in the /data/ folder from the client.
+
+ In the `/tools` folder, there's a file called `soda.rar`, extract that, and put it in the client folder `./Shining Lore/data/.
 
 In a CMD, cd to it, then do `Soda.exe /e`. There's a few other paramaters you can input, but this will extract everything, which is all you'll need.
 
 Once done, you'll be left with `_ExeFile_Celes` (celes is the data base name, unsure of its importance), `Event` (holds scripting stuff), `Graphic` (contains all the models for the game, which can be viewed with the PNXviewer in tools), `Misc` (Holds all .sox files. This will be the ones the game reads off of), `Sound` (Contains all music/sound effects the game uses), `Zone`, (contains all the data for maps)
 
 Once you finish editing your files, go back to the cmd, and in the dir for /data/ type `Soda.exe /acd Misc` this will recompile what you changed. Because this is based on 16/32 bit, doing /Misc, it will look for a c:/Misc/, instead of relative folders.
+
+Now when the executable is ran, it will read any text changes. 
