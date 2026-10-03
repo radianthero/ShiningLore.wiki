@@ -52,7 +52,7 @@ Once that's finished, people will now be able to connect to the server with the 
 
 <img width="512" height="538" alt="image" src="https://github.com/user-attachments/assets/97151da3-d48c-47e5-8372-47ef5c53cf88" />
 
-# How to edit the default IPs so people can join my server
+# How to edit the default IPs so people can join the server
 
 This is theoretical, since I haven't actually done a full test of it. But making the server and editing the addresses in a VM, before connecting on my host computer with the IP does let me join, so these steps should work fine.
 
