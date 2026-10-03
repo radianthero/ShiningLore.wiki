@@ -32,7 +32,7 @@ Now, press the big button to the left of Y/Z, called Step1; this will open the C
 
 Next, in Step2, press the button that shows Gateway in the middle. 
 
-If you get an OBSC error, do the following commands: `cd /d D:\usr\local\mysql\bin `, then `mysqld-nt.exe --console --basedir="D:\usr\local\mysql" --datadir="D:\usr\local\mysql\data" 
+If you get an OBSC error, do the following commands: `cd /d D:\usr\local\mysql\bin `, then `mysqld-nt.exe --console --basedir="D:\usr\local\mysql" --datadir="D:\usr\local\mysql\data"`
 
 You can add this program to PATH if you want, but once it's opened, you don't have to reopen it, so it's not much of a hassle. Doing this will open the Gateway. This will take a few seconds to load.
 
