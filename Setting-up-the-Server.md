@@ -44,10 +44,24 @@ Next, go to the Zone tab and make sure that all the NO. Zones are enabled. I'm u
 
 <img width="442" height="398" alt="image" src="https://github.com/user-attachments/assets/f7802a80-dcc5-4dbe-80ed-d0d390f98f9b" />
 
-Now back in the Load tab, press the ZoneServer button that's on the right. This will now open all the zones one at a time. 
+Now, back in the Load tab, press the ZoneServer button that's on the right. This will now open all the zones one at a time. 
 
 <img width="437" height="166" alt="image" src="https://github.com/user-attachments/assets/505110c7-003b-4c2b-9854-9a71d3356d0d" />
 
-Once that's finished, people will now be able to connect to the server with the given ip.
+Once that's finished, people will now be able to connect to the server with the given IP.
 
 <img width="512" height="538" alt="image" src="https://github.com/user-attachments/assets/97151da3-d48c-47e5-8372-47ef5c53cf88" />
+
+# How to edit the default IPs so people can join my server
+
+This is theoretical, since I haven't actually done a full test of it. But making the server and editing the addresses in a VM, before connecting on my host computer with the IP does let me join, so these steps should work fine.
+
+Go to `D:\usr\www\html\config`; this is where the server config files exist.
+
+The main thing you need to edit is `serverinfo.txt`, as this is where all the server ports are. Simply change the public/private server address, open your ports, then save. 
+
+`notice.txt` is a text notice that gets displayed at the launcher; it seems to be disabled?
+
+`notice2.txt` is another text notice that gets shown in-game 
+
+`serverconfig` is where the URLs to register if pressed in the client, you'll have to change these manually to your own IP/website. 
