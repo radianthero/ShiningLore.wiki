@@ -1,4 +1,4 @@
-While these files are in /Misc/ in the D: drive, these are NOT the files that are read by the client/server. But this is still helpful for documenting what can be changed.
+Mostly for documentation.
 
 ## Slserver/Misc/ZoneStringTables
 
@@ -56,7 +56,7 @@ NPC -
 
 NewEventTest -  
 
-Shop - Unknown, it has a lot of names so perhaps the shop owner names? Mostly empty.
+Shop - Unknown; it has a lot of names, so perhaps the shop owner's names? Mostly empty.
 
 TZone1 - Unknown, lots of names, maybe test room? It makes reference to wines that give buffs to things like stats, skills, etc.
 
@@ -70,9 +70,9 @@ QuestTest04 -
 
 ## Slserver/Misc
 
-This is where text is for non NPCs, things like item names/description, ability names, etc. Mostly blank means it has a few strings that might be names, or just junk data. This is pulled from the Angel e-book, with translation done with deepl. 
+This is where text is for non-NPCs, things like item names/description, ability names, etc. Mostly blank means it has a few strings that might be names, or just junk data. This is pulled from the Angel e-book, with translation done with DeepL. 
 
-ability_client - The setting of skill attributes, the attack, scope, action, etc. of the skills
+ability_client - The setting of skill attributes: the attack, scope, action, etc. of the skills
 
 ability_part2 - Expanding the skill
 
@@ -84,7 +84,7 @@ EventDefFuncClient - Unknown
 
 EventDefFuncServer - Unknown
 
-external_jamming_list - Anti cheat, looking for speed
+external_jamming_list - Anti-cheat, looking for any hacks
 
 GlobalClientEvent - Record the client's events
 
@@ -94,23 +94,23 @@ hair_color - Coloring of hairstyle files through RGB color matching
 
 hair_stylist - Set hairstyles, hair color, gender, and prices for hairdressers in the city
 
-Hairstyle - Various hairstyles corresponding to the gender, hair_stylist.sox hairstyle ID needs to exist here
+Hairstyle - Various hairstyles corresponding to the gender; hair_stylist.sox hairstyle ID needs to exist here
 
 interior_furniture - The item ID corresponding to several pieces of furniture
 
 interior_room - IDs of several rooms
 
-item_combination -  The probability of success, whether the loss, the number of items needs, etc. 
+item_combination -  The probability of success, whether the loss, the number of items needed, etc. 
 
 item_modifier - The setting of the additional attributes of the equipment: such as the material and effect required for the characteristics of the tailor to the clothes
 
-item_set - Categorize multiple item numbers, NPC trading and monster drops corresponding to the item group ID.
+item_set - Categorize multiple item numbers, NPC trading, and monster drops corresponding to the item group ID.
 
-itemTable - Properties of items: use level, use effect, whether consumption, items several groups, etc
+itemTable - Properties of items: use level, use effect, whether consumable, items in several groups, etc
 
 levelup_ability - Changes in skill attacks after character escalation
 
-lv_db - Points of strength, agility, life, and so on in which each occupation is upgraded under different attributes
+lv_db - Points of strength, agility, life, and so on, in which each occupation is upgraded under different attributes
 
 LV_EXT_DB - The experience value required for each level to the next level: the less EXT, the faster the upgrade
 
@@ -118,7 +118,7 @@ lvup_db - The growth of points in the case of VG, G, L, and P, that is, the ange
 
 Map_Continent - The connection between maps in the continent
 
-merchant - The game NPC merchant's trade, the item ID is item_set.sox Items in the classification number
+merchant - The game NPC merchant's trade; the item ID is item_set.sox Items in the classification number
 
 minimap - Small map displayed in the top left corner of the game, setting the name of the relevant building and corresponding icon
 
@@ -130,21 +130,21 @@ minigame_slmon - Set the appearance, attack, life, movement, etc. of each piece
 
 minigame_typing - Set the monster ID and movement speed, probability, and length of the phrase in the game.
 
-minigame_typing_balance - Set the typing game monster attacks, effects and duration of items.
+minigame_typing_balance - Set the typing game monster attacks, effects, and duration of items.
 
 minigame_typing_word - The game will randomly produce the text and phrases contained in the file
 
-minigame_UFO - The speed of the UFO egg grab and the frequency of cursor click
+minigame_UFO - The speed of the UFO egg grab, and the frequency of cursor clicks
 
 Monster- In-game monster properties (level, damage, drop, defense, range of movement)
 
-MONSTER_ATTACK_TYPE - It is not known that there is only one type of attack damage, and it is estimated that it represents physical damage.
+MONSTER_ATTACK_TYPE - It is not known whether there is only one type of attack damage, and it is estimated that it represents physical damage.
 
-MONSTER_MOVE_TYPE - Monsters move speed and time to pursuit
+MONSTER_MOVE_TYPE - Monsters' movement speed and time to pursue
 
 MONSTER_part2 - Every monster's attack
 
-pet_ability - Ability the type of pet (development unfinished)
+pet_ability - Ability of the type of pet (development unfinished)
 
 pet_conversion - Changes in experience, attacks, life recovery, flight, etc. needed for pet growth
 
@@ -162,7 +162,7 @@ sound - Key sound effects
 
 string_subs - Language filter (18+, most are in Chinese, but there's a lot of messed up stuff)
 
-StringTableKorean - UI, item names, some dialogue. Most strings used in the game is here
+StringTableKorean - UI, item names, some dialogue. Most strings used in the game are here
 
 StringTableKorean_Tip - Unkown
 
@@ -174,7 +174,7 @@ weapon_animation_category - Various movements of characters when they take weapo
 
 whether_forecast - Set the light, density, cloud, fog effect, and classify the number
 
-Whether_forecast2 - Set the light, density, cloud, fog effect with weather number 1001 
+Whether_forecast2 - Set the light, density, cloud, and fog effects with weather number 1001 
 
 Whether_forecast3 - Set the weather number 3001 for light, density, clouds, fog effects
 
