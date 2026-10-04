@@ -4,9 +4,7 @@ I'll be talking about the findings I've found out about the files here, and upda
 
 On Windows XP, installing the East Asian language pack and Unicode to Chinese PCR is enough to see the language on the launcher/client.
 
-On Windows 10, you may install the Chinese language pack, but changing the Unicode to Chinese Simplified will break the Load launcher. But you can also use LocaleEmulator (https://github.com/xupefei/Locale-Emulator/releases). 
-
-However, this doesn't work on shortcuts, which is important, so you'll also want the LEShortcutCreator (https://github.com/Svintooo/LEShortcutCreator). This way, you can set the game client to only use it, and the server won't break.
+On Windows 10, you may install the Chinese language pack, but changing the Unicode to Chinese Simplified will break the Load launcher.
 
 One of the most important things to know is the included handbook. On XP, you can go to D:, the star folder, then open the ladybug icon. This will load the handbook and give you a lot of information about setting things up.
 
