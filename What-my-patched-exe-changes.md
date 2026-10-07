@@ -123,3 +123,20 @@ This one was pretty simple; there's a hard-coded value of 3 for clickable areas.
 
 `316B1A`  03 → 7F
 `316B26`  04 → 7F
+
+
+## Path 6: Removing startup arguments
+
+Typically, you would have needed to use `/updatecomplete:0 /win /gwip: 127.0.0.1` in the Target in order to get the game to run
+
+These are flags being forced to be set to get past some stuff
+
+To remove the /updatecomplete:, you need to go to `369F88` and switch `29` to `3B`, which is just a jump to skip the Launcher
+
+For the IP, the game stores a hardcoded value and accepts a custom one. The hardcoded one is from a dead server and will always fail; the /gwip: function lets you add the custom one. In order to remove the need, we skip the custom one with a NOP and fill in the hard-coded one for our own server. Keep in mind, if you're hosting a server, it'll be different than localhost, but my example will only show localhost
+
+To remove the /gwip:, you need to do 2 edits first: in `312DE7` put `74 16` → `90 90`. Next, we'll add our own IP. Go to `48EF14` and change `31 31 2E 32 33 33 2E 34 30 2E 31 31 30 00` to `31 32 37 2E 30 2E 30 2E 31 00 00 00 00 00 00`. This adds a few 00s for padding and will then spell out the number 127.0.0.1. Now you can log into the server with the client without needing gwip.
+
+Lastly is the /win command, and it is simple as well. The game checks whether it's on or off, defaults to on, so we just force it off. Change `369F54` from `74 07` → `90 90`
+
+Now you no longer need to use add commands to the target, it runs as is
