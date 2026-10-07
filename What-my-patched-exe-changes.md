@@ -96,4 +96,24 @@ I then found a massive empty spot, and made my code cave
 
 `00818f4b  JMP  0x004fec6e`
 
-This doesn't break the double-byte routine, so GBK, JIS, etc, will still work, but the English one will work as well
+This doesn't break the double-byte routine, so GBK, JIS, etc., will still work, but the English one will work as well
+
+## Patch 4: Further fixing English
+
+The game makes a bubble above the player's head when they talk, and it puts it into the chat. The text in the bubble required more work to make it more seamless, since it kept being clipped too early. The frame was sized at 5 px per character, so it was too narrow for real letter widths. The text widget was built from the same narrow rectangle, so anything wider was clipped. That is why "man" became "mn" and "day" lost its "y".
+
+In order to fix the bubble, this is done at `1119F6.` We increased the width of the cell from 5 to 6, giving the characters more room.
+
+
+`Before | 83 C4 0C 8B 55 F0 3B 55 CC 7E 08 8B 45 F0 89 45 90 EB 06 8B 4D CC 89 4D 90`
+
+`After | 83 C4 0C 8B 45 F0 3B 45 CC 0F 4C 45 CC 89 45 90 8B 45 C8 C1 E8 02 01 45 C8`
+
+But there was a new problem: the text was made from a widget, which included all the text boxes, including things like the login buttons and option buttons when you press escape. This bypasses that, so it only affects the bubble text. 
+
+At `1F0B15`
+
+`Before | 8B 45 0C 8B 4D 0C 8B 50 0C 2B 51 04 83 C2 01 52 8B 45 0C 8B 4D 0C 8B 50 08 2B 11 83 C2 01 52`
+
+`After | 8B 4D 0C 8B 41 0C 2B 41 04 40 50 8B 41 08 2B 01 81 7D 10 00 00 10 41 75 02 01 C0 40 50 90 90`
+
