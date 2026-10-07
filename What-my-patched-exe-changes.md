@@ -117,3 +117,9 @@ At `1F0B15`
 
 `After | 8B 4D 0C 8B 41 0C 2B 41 04 40 50 8B 41 08 2B 01 81 7D 10 00 00 10 41 75 02 01 C0 40 50 90 90`
 
+Patch 5: Adding slots 4/5 for characters.
+
+This one was pretty simple; there's a hard-coded value of 3 for clickable areas. Moving it to 5 lets you click the extra two chairs. I'm unsure why this was restricted; maybe for server costs or to be given to subscribers? The Angel server already accepts 5 characters in the database, so it's not a problem. Didn't test it for 6+ characters, but there's probably not enough slots for it anyways.
+
+`316B1A`  03 → 7F
+`316B26`  04 → 7F
