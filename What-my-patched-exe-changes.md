@@ -1,4 +1,4 @@
-Mostly for documentation for myself, but can be useful to others.
+Mostly for documentation for myself, this assumed the original client was unpacked from the UPX archive.
 
 The Angel server is different from the original servers in small but important ways. When I say server, I'm referring to Angel.
 
@@ -140,3 +140,23 @@ To remove the /gwip:, you need to do 2 edits first: in `312DE7` put `74 16` → 
 Lastly is the /win command, and it is simple as well. The game checks whether it's on or off, defaults to on, so we just force it off. Change `369F54` from `74 07` → `90 90`
 
 Now you no longer need to use add commands to the target, it runs as is
+
+## Patch 7: Fixing the config resolution
+
+You'll notice that when you open the config file, then the game, the resolution doesn't always change to what you want it to be. The Resolution value that SlConfig saves in the registry is a single number, the screen width. The original code compared it against only three widths:
+
+1024 | 1024x768
+1152 | 1152x864
+1280 | 1280x960
+
+If no comparison can be made, it defaults to 800x600. So in order to allow for a wider range or resolutions, we have to re do the whole formula.
+
+At `36C633` you'll change
+
+`8B 4D FC 89 4D F0 81 7D F0 00 04 00 00 74 40 81 7D F0 80 04 00 00 74 21 81 7D F0 00 05 00 00 74 02 EB 42 C7 05 E4 18 9C 00 00 05 00 00 C7 05 E8 18 9C 00 C0 03 00 00 EB 40 C7 05 E4 18 9C 00 80 04 00 00 C7 05 E8 18 9C 00 60 03 00 00 EB 2A C7 05 E4 18 9C 00 00 04 00 00 C7 05 E8 18 9C 00 00 03 00 00 EB 14`
+
+To 
+
+`8B 45 FC 3D 80 02 00 00 72 5B 3D 00 10 00 00 77 54 8D 14 40 C1 EA 02 3D 00 04 00 00 76 06 8D 14 C0 C1 EA 04 A3 E4 18 9C 00 89 15 E8 18 9C 00 EB 48 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90`
+
+The 90s are maybe a bit sloppy, but it does get the job done. I did mess around with trying 1440p, but the game doesn't support it. In theory, you could add to the formula, but the UI doesn't scale with higher res, so I don't see why you'd want to do that anyways. 
