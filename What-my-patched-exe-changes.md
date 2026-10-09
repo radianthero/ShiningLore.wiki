@@ -2,7 +2,9 @@ Mostly for documentation for myself, this assumed the original client was unpack
 
 The Angel server is different from the original servers in small but important ways. When I say server, I'm referring to Angel.
 
-This is what the game checks in order to connect to the server
+## Patch 1: `0075F082, 6A 01 to 6A 00`
+
+This is what the game checks to connect to the server
 
 Connection | What it's for | What the server expects
 
@@ -10,15 +12,11 @@ Gateway, port 2000 | login, character list | plaintext
 Port 2001 | downloading the zone's data | plaintext
 Zone, port 6401 | actually playing | scrambled
 
-The original client scrambles all three, maybe for encryption. But the server only wants the third scrambled. That mismatch is why the original could never get past "Updating": the gateway couldn't read anything it sent, and hung on Updating, though still giving a keep-alive signal.
-
-## Patch 1: `0075F082, 6A 01 to 6A 00`
+The original client scrambles all three, maybe for encryption. But the server only wants the third scrambled. That mismatch is why the original could never get past "Updating" as the gateway couldn't read anything it sent, and hung on Updating, though still giving a keep-alive signal.
 
 Every connection object has a one-byte switch (at offset 0x34) that says "scramble my traffic". The switch isn't decided inside the connection. Whoever creates the connection passes it in as a 1 or a 0.
 
 6A 01 is the instruction push 1, which is the game code saying "create a gateway-style connection, scrambling on". Changing it to 6A 00 (push 0) says "scrambling off". The zone connection is created somewhere else, with its own push 1.
-
-6A 01 is the instruction push 1, which is the game code saying "create a gateway-style connection, scrambling on". Changing it to 6A 00 (push 0) says "scrambling off". The zone connection is created somewhere else, with its own push 1, which we left alone.
 
 ## Patch 2: `00758E62, EB 0E`
 
@@ -49,13 +47,13 @@ So this is the original code
 
 `004fec6e  JMP 004fe443           ; go back to the top of the loop`
 
-Because the devs made the text only for double-byte, instead of single-byte text, this broke the English badly. So I changed theproblem with a JMP, and a NOP for the left over
+Because the devs made the text only for double-byte, instead of single-byte text, this broke the English badly. So I changed theproblem with a JMP, and a NOP for the leftover
 
 `004fec68 e9 a3 a2 31 00         JMP 00818f10`
 
 `90                              NOP`
 
-I then found a massive empty spot, and made my code cave
+I then found a massive empty spot and made my code cave
 
 
 `00818f10  CMP  byte ptr [EBP + -0x2c],0x80`
