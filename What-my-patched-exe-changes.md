@@ -144,8 +144,11 @@ Now you no longer need to use add commands to the target, it runs as is
 You'll notice that when you open the config file, then the game, the resolution doesn't always change to what you want it to be. The Resolution value that SlConfig saves in the registry is a single number, the screen width. The original code compared it against only three widths:
 
 1024 | 1024x768
+
 1152 | 1152x864
+
 1280 | 1280x960
+
 
 If no comparison can be made, it defaults to 800x600. So in order to allow for a wider range or resolutions, we have to re do the whole formula.
 
